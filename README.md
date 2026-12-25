@@ -4,10 +4,6 @@ Frontend developer in Cologne, Germany. I work mainly with Vue, Nuxt and TypeScr
 
 I've been a frontend developer at MIR MEDIA since 2022. Before that I worked at ZarinPal and Ghesta in Tehran.
 
-### Selected work
-
-**[grafenegg.com](https://www.grafenegg.com)**: I built the Grafenegg website.
-
 ### Building now
 
 **Talkroom**: a web app for practising a spoken language out loud, then getting a feedback report. Nuxt 4, Fastify, Postgres, and typed messages shared by client and server. It's in early development, and I'll open the repo once the first version runs.
