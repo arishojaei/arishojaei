@@ -18,8 +18,6 @@ I've been a frontend developer at MIR MEDIA since 2022. Before that I worked at 
 
 **Also:** React, Next.js, Node.js
 
-Most of my work code is in private company repositories, so this profile shows only a small part of it.
-
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/ari-shojaei/) · [Dribbble](https://dribbble.com/ari-shojaei) · amnshojaei@gmail.com
